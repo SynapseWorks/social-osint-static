@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Social OSINT (Static)</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>🔗 Social OSINT</h1>
+        <p>Generate search links for usernames or names on popular platforms.</p>
+        <form id="searchForm">
+            <div class="fields">
+                <input type="text" id="username" placeholder="Username" />
+                <input type="text" id="firstName" placeholder="First name" />
+                <input type="text" id="lastName" placeholder="Last name" />
+            </div>
+            <fieldset id="platforms">
+                <legend>Select platforms</legend>
+                <label><input type="checkbox" value="twitter" checked /> Twitter</label>
+                <label><input type="checkbox" value="instagram" checked /> Instagram</label>
+                <label><input type="checkbox" value="facebook" checked /> Facebook</label>
+                <label><input type="checkbox" value="tiktok" checked /> TikTok</label>
+                <label><input type="checkbox" value="github" checked /> GitHub</label>
+                <label><input type="checkbox" value="linkedin" checked /> LinkedIn</label>
+                <label><input type="checkbox" value="youtube" checked /> YouTube</label>
+                <label><input type="checkbox" value="reddit" checked /> Reddit</label>
+            </fieldset>
+            <button type="submit">Generate Links</button>
+        </form>
+        <div id="status"></div>
+        <ul id="results"></ul>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
